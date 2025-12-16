@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    background-color: #000f27;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-size: cover;
+}
+
+section {
+    /* Adiciona espaçamento interno de 20px */
+    padding: 25px;
+    /* Adiciona margem externa de 20px */
+    margin: 15px;
+    /* Define o fundo como branco */
+    background-color: rgb(255, 255, 255);
+    /* Arredonda os cantos em 8px */
+    border-radius: 8px;
+    /* Define a largura como 70% do container pai */
+    width: 90%;
+    box-shadow: 0px 0px 15px 12px rgba(0, 0, 0, 0.5);
+}
+
+.background-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta o vídeo para cobrir todo o fundo */
+    z-index: -1; /* Coloca o vídeo atrás dos elementos */
+}
+
+.conteudo {
+    position: relative;
+    color: white; /* Cor do texto para contraste */
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    z-index: 1; /* Garante que os elementos estejam na frente */
+}
+
+header {
+    background-color: #000000;
+    display:flex;
+    justify-content:space-between;
+    width: 100%;
+    height: 90px;
+    padding-top: 1,5rem;
+    align-items: center;
+   
+}
+
+header nav {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 9px;
+    
+}
+
+header nav ul {
+    display: flex;
+    list-style-type: none;
+    margin: 5px 0;
+    padding: 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+header nav ul li a {
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    margin:10px;
+    
+}
+
+header nav ul li a:hover {
+    /* Muda a cor de fundo para branco */
+    background-color: white;
+    /* Muda a cor do texto para azul escuro */
+    color: black;
+    /* Aumenta levemente o tamanho (efeito de zoom) */
+    transform: scale(1.05);
+}
+
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.techhome {
+    width: auto;
+    color: #000c96;
+}
+
+span {  
+    color:rgb(255, 255, 255);
+    text-shadow: 
+    0 0 35px #ffffff, /* Brilho perto do texto */
+    0 0 35px #ffffff1f, /* Brilho mais forte */
+    0 0 45px #ffffff, /* Brilho distante */
+    0 0 30px #ffffff; /* Efeito de brilho maior */
+}
+
+hr {         /* a linha da home   */
+    width: 414%;
+    display: flex;
+    border: 10px solid rgb(0, 0, 0);
+    border-color: rgb(255, 255, 255); 
+    box-shadow: 0px 0px 10px 0px #ffffff;
+    transform: translateX(-50%);
+}
+
+.click {   /* texto do home*/
+   width: auto;
+   color: white;
+}
+    
+.clickicon img {  /*texto debaixo */
+    max-width: 130px;
+}
+
+.clickicon h1 {
+    color: white;
+}
+
+.clickicon p {
+    color: white;
+}
+
+.compreja a { /*texto q redireciona pro catalogo */
+    color: white;
+    border: solid;
+    padding: 10px 10px;
+    font-size: 16px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Para animação suave */
+    
+}
+
+.compreja a:hover { /*funçao q aumenta o texto e faz mudar de cor */
+    padding: 15px 10px; /* Aumenta o tamanho */
+    font-size: 18px; /* Aumenta a fonte */
+    background-color: #ffffff; /* Cor de fundo muda */
+    color: black
+    
+}
+
+
+
+
+.logo img {             /* logo do site que ta no header*/
+    width: 115px;
+    height: 40px;
+    margin-left: 1rem; /*A LOGO TA TORTA PRO LADO PQ A HITBOX TA MUITO MAIOR Q A IMAGEM EM SI*/
+}
+
+.loagin img {  /*icone de login */
+    width: 40px;
+    height: auto;
+    margin-right: 1.2rem;
+}
+
+
+
+.allcard {       /*caixa que engloba todos os cards */
+    display: flex;
+    padding: 50px;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.card { /*cartoes de produto do catalogo */
+    background-color: rgb(252, 252, 252);
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px #ffffffaa;
+    overflow: hidden;
+}
+
+.card img {   /*imagem dentro do cartao */
+    width: 100%;
+    height: 200%;
+    object-fit: cover;
+}
+
+.card-content { /* conteudo do cartao em outra div pra n dar bugs */
+    padding: 20px;
+    text-align: center;
+}
+
+.card h1 {
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+}
+
+.card h2 {
+    font-size: 1em;
+    color: rgb(128, 128, 128);
+}
+
+.card button { /*botao do cartao que redireciona pra pagina de compra(se realmente fosse uma loja) */
+    width: 65px;
+    height: 20px;
+    padding: none;
+    color: #ffffff;
+    background-color: #0b0a32;
+    border: 30px;
+    border-radius: 1px; 
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.buypreco {   /*a tag span do html que eu usei pra mudar a cor do valor dos produtos */
+    color: #00b7ff;
+}
+
+.buy:hover {   /*hover que deixa o botão cinza ao passar com o mouse por cima */
+    background-color: #8b8b8b; /* Cor do botão de "comprar" dentro do cartão */
+  }
+
+.login-container { /*caixa que guarda o formulário de login */
+   /* Define o fundo como branco */
+   background-color: white;
+   /* Adiciona espaçamento interno */
+   padding: 20px;
+   /* Adiciona margem superior */
+   margin-top: 20px;
+   /* Arredonda os cantos */
+   border-radius: 8px;
+   /* Ocupa toda a largura disponível */
+   width: 100%;
+   /* Limita a largura máxima */
+   max-width: 40%;
+   /* Adiciona sombra suave */
+   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+form { /*formulário do login */
+    flex-direction: column;
+    display: flex;
+}
+
+form label {
+    /* Adiciona espaço abaixo das labels */
+    margin-bottom: 5px;
+}
+
+form input, form textarea {
+    /* Adiciona espaçamento interno */
+    padding: 10px;
+    /* Adiciona espaço abaixo dos campos */
+    margin-bottom: 15px;
+    /* Adiciona borda cinza clara */
+    border: 1px dotted  #dadada;
+    /* Arredonda os cantos */
+    border-radius: 5px;
+}
+
+form button { /*botão do formulario que envia as informaçoes  */
+    width: 100%;
+    /* Adiciona espaçamento interno */
+    padding: 20px 20px;
+    /* Define a cor de fundo (azul escuro) */
+    background-color: #0b0a32;
+    /* Define a cor do texto como branco */
+    color: rgb(255, 255, 255);
+    /* Remove a borda */
+    border: none;
+    /* Arredonda os cantos */
+    border-radius: 5px;
+    /* Muda o cursor para mãozinha ao passar por cima */
+    cursor: pointer;
+}
+
+form button:hover { /*form que Muda a cor de fundo ao passar o mouse */
+    background-color: #999999;
+}
+
+.pdologin {  /*muda a cor do texto que ta embaixo do "entrar" no login */
+    color: rgb(123, 123, 123);
+}
+
+.push {  /*botão de voltar ao topo */
+    width: 50px;
+    height: 30px;
+    padding: 0px 1px 0px 0px;
+    margin-bottom: 10px;
+    color: white;
+    background-color: #0b0a32;
+    border-radius: 12px;
+    border: 2px solid rgb(255, 255, 255);
+}
+
+.push:hover { /*hover que muda a cor do botao de voltar ao topo para roxo  */
+    background-color: #8000ff; /* Cor do botão ao passar o mouse (verde mais escuro) */
+  }
+
+footer {
+    /* Define a cor de fundo (azul escuro) */
+    background-color: #000000;
+    /* Define a cor do texto como branco */
+    color: rgb(255, 255, 255);
+    /* Centraliza o texto */
+    text-align: center;
+    /* Adiciona espaçamento interno */
+    padding: 10px;
+    /* Empurra o footer para o final da página */
+    margin-top: auto;
+    /* Ocupa toda a largura disponível */
+    width: 100%;
+    /* Define o posicionamento como relativo */
+    position: relative;
+}
+
+@media (max-width: 600px) {
+    body {
+        background-color: lightblue;
+        color: white;
+    }
+}

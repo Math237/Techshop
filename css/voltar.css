@@ -1,0 +1,29 @@
+#voltarAoTopo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none; /* Inicialmente oculto */
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+    #voltarAoTopo {
+        width: 100%;
+        /* Adiciona espaçamento interno */
+        padding: 20px 20px;
+        /* Define a cor de fundo (azul escuro) */
+        background-color: #212131;
+        /* Define a cor do texto como branco */
+        color: rgb(255, 255, 255);
+        /* Remove a borda */
+        border: none;
+        /* Arredonda os cantos */
+        border-radius: 5px;
+        /* Muda o cursor para mãozinha ao passar por cima */
+        cursor: pointer;
+
+    }
